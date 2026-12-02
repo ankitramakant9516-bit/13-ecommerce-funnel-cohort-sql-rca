@@ -65,8 +65,8 @@ with tab_funnel:
         )
     )
     fig_funnel.update_layout(height=420, margin=dict(t=20, b=20))
-    st.plotly_chart(fig_funnel, use_container_width=True)
-    st.dataframe(funnel_df, use_container_width=True, hide_index=True)
+    st.plotly_chart(fig_funnel, width="stretch")
+    st.dataframe(funnel_df, width="stretch", hide_index=True)
 
 with tab_cohort:
     metric_choice = st.radio(
@@ -83,7 +83,7 @@ with tab_cohort:
         aspect="auto",
     )
     fig_heat.update_layout(height=480)
-    st.plotly_chart(fig_heat, use_container_width=True)
+    st.plotly_chart(fig_heat, width="stretch")
 
 with tab_ltv:
     fig_ltv = px.bar(
@@ -99,12 +99,12 @@ with tab_ltv:
         barmode="group",
         title="12-Month Realized Contribution LTV vs CAC (INR)",
     )
-    st.plotly_chart(fig_ltv, use_container_width=True)
-    st.dataframe(ltv_df, use_container_width=True, hide_index=True)
+    st.plotly_chart(fig_ltv, width="stretch")
+    st.dataframe(ltv_df, width="stretch", hide_index=True)
 
 with tab_rca:
     st.subheader("Automatically Flagged Conversion & Latency Anomalies")
-    st.dataframe(anomalies, use_container_width=True, hide_index=True)
+    st.dataframe(anomalies, width="stretch", hide_index=True)
 
     selected_method = st.selectbox("Payment Method", sorted(rca_df["payment_method"].unique()), index=2)
     slice_df = rca_df[rca_df["payment_method"] == selected_method].sort_values("month")
@@ -119,7 +119,7 @@ with tab_rca:
             markers=True,
             title=f"{selected_method} Checkout -> Payment Success (%)",
         )
-        st.plotly_chart(fig_conv, use_container_width=True)
+        st.plotly_chart(fig_conv, width="stretch")
     with col_b:
         fig_lat = px.line(
             slice_df,
@@ -129,10 +129,10 @@ with tab_rca:
             markers=True,
             title=f"{selected_method} Avg Gateway Latency (ms)",
         )
-        st.plotly_chart(fig_lat, use_container_width=True)
+        st.plotly_chart(fig_lat, width="stretch")
 
     st.subheader("Regional Consistency Check (Android UPI across City Tiers)")
-    st.dataframe(tier_df, use_container_width=True, hide_index=True)
+    st.dataframe(tier_df, width="stretch", hide_index=True)
 
 with tab_sql:
     sql_files = {p.name: p.read_text(encoding="utf-8") for p in sorted(SQL_DIR.glob("*.sql"))}
@@ -145,4 +145,4 @@ with tab_sql:
         else:
             with sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True) as conn:
                 out_df = pd.read_sql_query(query_text, conn)
-            st.dataframe(out_df, use_container_width=True, hide_index=True)
+            st.dataframe(out_df, width="stretch", hide_index=True)
