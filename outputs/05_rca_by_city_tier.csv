@@ -1,0 +1,7 @@
+city_tier,period,checkout_sessions,paid_sessions,payment_success_pct,avg_latency_ms
+Tier 1,2025-08 (Incident),39,11,28.21,3738.0
+Tier 1,Other Months (Baseline),389,276,70.95,420.6
+Tier 2,2025-08 (Incident),32,12,37.5,3293.8
+Tier 2,Other Months (Baseline),240,176,73.33,448.5
+Tier 3,2025-08 (Incident),16,4,25.0,3926.8
+Tier 3,Other Months (Baseline),123,101,82.11,435.5

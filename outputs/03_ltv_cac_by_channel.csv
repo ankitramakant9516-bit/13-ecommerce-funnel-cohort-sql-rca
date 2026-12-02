@@ -1,0 +1,6 @@
+acquisition_channel,acquired_users,ordering_users,user_order_conversion_pct,total_orders,total_spend_inr,total_gmv_inr,gmv_share_pct,cac_inr,realized_ltv_inr,ltv_to_cac,est_payback_months
+Organic Search,1493,627,42.0,846,206820.02,1527587.65,33.07,138.53,275.12,1.99,6.0
+Referral,583,240,41.17,335,152829.62,591043.76,12.8,262.14,277.55,1.06,11.3
+Paid Search,1376,511,37.14,664,518487.65,1193612.52,25.84,376.81,237.04,0.63,19.1
+Affiliate,501,168,33.53,228,194542.51,414538.37,8.97,388.31,223.94,0.58,20.8
+Social Ads,1047,385,36.77,496,632837.9,892527.1,19.32,604.43,232.01,0.38,31.3

@@ -1,0 +1,39 @@
+{
+  "total_landing_sessions": 27476,
+  "total_paid_sessions": 2569,
+  "overall_session_conversion_pct": 9.35,
+  "average_order_value_inr": 1798.1,
+  "avg_m1_retention_pct": 47.91,
+  "avg_m3_retention_pct": 27.04,
+  "avg_m6_retention_pct": 17.54,
+  "best_ltv_cac_channel": {
+    "channel": "Organic Search",
+    "ltv_to_cac": 1.99,
+    "cac_inr": 138.53,
+    "realized_ltv_inr": 275.12
+  },
+  "worst_ltv_cac_channel": {
+    "channel": "Social Ads",
+    "ltv_to_cac": 0.38,
+    "cac_inr": 604.43,
+    "realized_ltv_inr": 232.01
+  },
+  "flagged_anomaly_count": 1,
+  "top_rca_incident": {
+    "month": "2025-08",
+    "device": "Android",
+    "payment_method": "UPI",
+    "checkout_sessions": 87,
+    "paid_sessions": 27,
+    "payment_success_pct": 31.03,
+    "baseline_success_pct": 74.32,
+    "delta_vs_baseline_pp": -43.29,
+    "mom_delta_pp": -40.57,
+    "avg_latency_ms": 3609.4,
+    "baseline_latency_ms": 435.1,
+    "latency_ratio_vs_baseline": 8.29,
+    "z_score": -9.24,
+    "est_lost_orders": 37.7,
+    "est_lost_gmv_inr": 67788.23
+  }
+}

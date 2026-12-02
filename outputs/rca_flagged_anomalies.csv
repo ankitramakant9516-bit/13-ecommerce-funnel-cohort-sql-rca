@@ -1,0 +1,2 @@
+month,device,payment_method,checkout_sessions,paid_sessions,payment_success_pct,baseline_success_pct,delta_vs_baseline_pp,mom_delta_pp,avg_latency_ms,baseline_latency_ms,latency_ratio_vs_baseline,z_score,est_lost_orders,est_lost_gmv_inr
+2025-08,Android,UPI,87,27,31.03,74.32,-43.29,-40.57,3609.4,435.1,8.29,-9.24,37.7,67788.23
